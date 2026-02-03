@@ -1,0 +1,63 @@
+.main {
+    margin-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.Titr {
+    margin: 0;
+    font-family: vazir;
+    font-weight: 300;
+    color: white;
+    background-color: rgb(8, 34, 73);
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* height: 10px; */
+    padding-bottom: 80px;
+    padding-top: 35px;
+    cursor:default;
+}
+
+.discr {
+    font-family: vazir;
+    color: rgba(0, 0, 0, 0.6);
+    width: 1100px;
+    text-align: justify;
+}
+
+.imgRow {
+    display: flex;
+    gap: 10px;
+}
+
+.imgPos {
+    position: relative;
+}
+
+.imgPos > img {
+    height: 300px;
+    width: 210px;
+    object-fit: cover;
+    border-radius: 30px;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+.imgText {
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+    font-size: 18px;
+    color: white;
+    font-family: vazir;
+}
+
+/* .imgRow1 > img{
+    object-fit: none;
+    max-width: 100%;
+    height: auto;
+    } */
+    

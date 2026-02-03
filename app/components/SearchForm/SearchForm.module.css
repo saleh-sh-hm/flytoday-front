@@ -1,0 +1,133 @@
+.formBordered {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 1130px;
+    border-radius: 10px;
+    margin: -50px 0px 50px 0px;
+    background-color: white;
+    border: 1px solid rgb(189, 187, 187);
+}
+
+.form {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 1130px;
+    margin: -50px 0px 0px 0px;
+}
+
+.topBtn {
+    display: flex;
+    justify-content: center;
+    width: 1130px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgb(189, 187, 187);
+    border-radius: 10px 10px 0px 0px;
+}
+
+.topBtn>button {
+    font-family: vazir;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    color: rgb(31, 35, 82);
+    background-color: white;
+    /* padding: 13px 20px 13px 20px; */
+    height: 48px;
+    width: 100px;
+}
+
+.topBtn>button:hover {
+    border-bottom: 2px solid black;
+    padding-top: 3px;
+    
+}
+
+.midBtn {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-left: 905px;
+}
+
+.midBtn>button {
+    font-family: vazir;
+    font-size: 12px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    color: rgba(0, 0, 0, 0.767);
+    padding: 6px 5px 6px 5px;
+    width: 70px;
+    cursor: pointer;
+}
+
+.inputes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.location {
+    display: flex;
+    gap: 10px;
+}
+
+.location>input {
+    font-family: vazir;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.856);
+    width: 510px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-indent: 20px;
+}
+
+.location>button {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(0, 38, 255, 0.733);
+    border: 1px solid black;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: white;
+    margin-top: 5px;
+    margin-left: -20px;
+    margin-right: -20px;
+    z-index: 0;
+
+}
+
+.dateNumber {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+}
+
+.dateNumber>input {
+    width: 467px;
+    height: 45px;
+    border: 1px solid black;
+    border-radius: 10px;
+    text-indent: 20px;
+}
+
+.dateNumber>button {
+    font-family: vazir;
+    font-size: 16px;
+    height: 49px;
+    width: 83px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    background-color: rgb(40, 92, 206);
+    cursor: pointer;
+}

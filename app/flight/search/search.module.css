@@ -1,0 +1,223 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: yekan;
+  gap: 20px;
+  margin-bottom: 2.5rem;
+}
+
+.body {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  width: 1120px;
+}
+
+/*****************************************    navbar    ****************************************/
+
+.navbar {
+  /* border: 1px solid rgb(194, 193, 193); */
+  border-radius: 15px;
+  width: 260px;
+  height: fit-content;
+  position: sticky;
+  top:161px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.priceTitle{
+  margin: 0px 0px 10px 0px;
+  line-height: 10px;
+  margin-top: 15px;
+}
+
+.airlineFilter {
+  line-height: 0;
+}
+
+.airlineItem {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+
+.airlineItem > input{
+  width: 18px;
+  height: 18px;
+}
+
+.airlineItem > img {
+  width: 18px;
+  height: 18px;
+  padding-right: 5px;
+}
+
+
+/**************************************    cardContainer    *************************************/
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  width: 850px;
+  border: 1px solid rgba(194, 193, 193, 0.589);
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.card:hover {
+  box-shadow: 0px 5px 7px rgba(0, 0, 0, 0.068);
+  transition: box-shadow 0.2s;
+}
+
+.mainContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 20px 0px 15px 0px;
+  flex-basis: 640px;
+}
+
+.flightInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  line-height: 0;
+}
+
+.airlineInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.locationInfo {
+  display: flex;
+  font-family: vazir-digit;
+  gap: 20px;
+}
+
+.originDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 0;
+  gap: 0px;
+  padding-bottom: 10px;
+}
+
+.durationBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  line-height: 0;
+  width: fit-content;
+}
+
+.duration {
+  font-size: 12px;
+  color: rgb(40, 92, 206);
+  background-color: rgba(0, 119, 255, 0.1);
+  border: 1px solid rgba(47, 0, 255, 0.1);
+  border-radius: 10px;
+  font-family: vazir-digit;
+}
+
+.destDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 0;
+  gap: 0px;
+}
+
+.planeChar {
+  transform: rotate(180deg);
+  font-size: 20px;
+}
+
+.line {
+  color: rgb(194, 193, 193);
+}
+
+.detailInfo {
+  font-size: 0.75rem;
+  font-family: vazir-digit;
+  color: rgb(46, 46, 46);
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 10px;
+}
+
+.backColor {
+  background-color: rgb(243, 242, 242);
+  padding: 0px 5px 0px 5px;
+}
+
+.detailInfo > div {
+  border-radius: 15px;
+  font-family: vazir-digit;
+}
+
+.capacity {
+  color: rgb(33, 124, 94);
+}
+
+.buyContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 0;
+  flex-basis: 220px;
+  border-right: 1px solid hsla(0, 1%, 76%, 0.281);
+  color: rgb(26, 100, 75);
+}
+
+.priceContainer {
+  display: flex;
+  align-items: center;
+}
+
+.price {
+  font-size: 20px;
+  font-family: vazir-digit;
+}
+
+.buyButton {
+  background-color: rgb(40, 92, 206);
+  color: white;
+  border-radius: 25px;
+  border: none;
+  font-family: vazir-digit;
+  /* font-family: yekan; */
+  font-size: 14px;
+  width: 185px;
+  height: 43px;
+  cursor: pointer;
+}
+
+.buyButton:hover {
+  background-color: rgb(28, 77, 182);
+}
+
+.law {
+  color: rgb(40, 92, 206);
+  font-size: 11px;
+  cursor: pointer;
+}

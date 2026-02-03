@@ -1,0 +1,249 @@
+.main {
+  display: flex;
+  justify-content: center;
+  font-family: yekan; 
+  gap: 25px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+
+/*****************************************    body    ****************************************/
+
+.flightCard {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 15px;
+  width: 800px;
+  padding: 0px 20px 10px 10px;
+}
+
+.flightTitle {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.titrSpace {
+  white-space: pre-wrap;
+}
+
+.changeBtn {
+  height: 38px;
+  width: 80px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 20px;
+  font-family: yekan;
+  font-size: 15px;
+  background-color: white;
+  color: rgb(40, 92, 206);
+  cursor: pointer;
+}
+
+.changeBtn:hover {
+  background-color: rgba(120, 167, 221, 0.288);
+}
+
+.midContent {
+  display: flex;
+  gap: 20px;
+}
+
+.timeSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-family: vazir-digit;
+}
+
+.duration {
+  color: gray;
+}
+
+.flash{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.verticalLine {
+  border-left: 2px solid rgba(29, 68, 141, 0.301);
+  height: 220px;
+}
+
+.discr {
+  font-size: 12px;
+}
+
+.flightDetails{
+  font-size: 15px;
+  white-space: pre;
+}
+
+.inputContact {
+  display: flex;
+  gap: 10px;
+}
+
+.inputEmail ,.inputPhone ,.inputCountry {
+  height: 45px;
+  border: 1px solid rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  font-family: yekan;
+  font-size: 16px;
+  padding-right: 10px;
+}
+
+.inputEmail {
+  width: 300px;
+}
+
+.inputPhone {
+  width: 200px;
+}
+
+.inputCountry {
+  width: 100px;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.row {
+  display: flex;
+  justify-content: stretch;
+  align-items: stretch;
+  gap: 15px;
+}
+
+.personInfo {
+  width: 394px;
+  height: 45px;
+  border: 1px solid rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  font-family: yekan;
+  font-size: 16px;
+  padding-right: 10px;
+}
+
+.genderField {
+  width: 408px;
+  height: 47px;
+  border: 1px solid rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  font-family: yekan;
+  font-size: 16px;
+  padding-right: 10px;
+  margin-right: 2px;
+}
+
+.defaultGender {
+  color: rgba(0, 0, 0, 0.2);
+}
+
+/*****************************************    navbar    ****************************************/
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: sticky;
+  top: 90px;
+  height: fit-content;
+}
+
+.timer {
+  display: flex;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 15px;
+  line-height: 22px;
+  font-size: 15px;
+  justify-content: center;
+  gap: 33px;
+}
+
+
+.totalPrice {
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 15px;
+  width: 270px;
+  height: fit-content;
+  line-height: 12px;
+}
+
+.calculate {
+  padding: 0px 10px 0px 10px;
+}
+
+.hr {
+  border: none;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+.detail {
+  font-size: 13px;
+}
+
+.detailParagraph {
+  display: flex;
+  justify-content: space-between;
+}
+
+.rightContent {
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 12px;
+  font-family: vazir-digit;
+}
+
+.finalPriceContainer {
+  font-size: 15px;
+  display: flex;
+  line-height: 5px;
+  gap: 35px;
+}
+
+.finalPrice {
+  color: rgb(30, 114, 86);
+  font-size: 18px;
+  font-family: vazir-digit;
+}
+
+.sumContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 15px;
+}
+
+.buy {
+  width: 245px;
+  height: 40px;
+  background-color: rgb(40, 92, 206);
+  color: white;
+  border-radius: 20px;
+  border: none;
+  font-family: yekan;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.endMessage {
+  display: flex;
+  justify-content: center;
+  font-family: yekan;
+  font-size: 34px;
+  padding: 100px 0px 100px 0px;
+}
+
+.scoreBox {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 15px;
+  line-height: 0px;
+  gap: 5px;
+  font-size: 14px;
+}

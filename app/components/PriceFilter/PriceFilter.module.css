@@ -1,0 +1,20 @@
+.filter {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-start;
+}
+
+.filterInput {
+  width: 119px;
+  height: 45px;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  border-radius: 7px;
+  font-family: vazir-digit;
+  text-indent: 20px;
+  direction: ltr;
+}
+
+.filterInput::placeholder {
+  font-size: 9px;
+  transform: translate(65px, -12px);
+}
